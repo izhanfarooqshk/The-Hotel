@@ -1,0 +1,248 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  color: #333;
+}
+
+
+header {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+header > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+/* --- NAVBAR --- */
+header nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 120px;
+  background: rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+}
+
+header nav:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+header nav h2 {
+  color: white;
+  font-size: 26px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+header nav ul li {
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+header nav ul li:hover {
+  color: #00c6ff;
+}
+
+
+#main h1 {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 90px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+#main1 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.box1 {
+  height: 60px;
+  width: 160px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  line-height: 60px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.box1:hover {
+  background-color: lightblue;
+}
+
+
+#icons {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 0;
+  background-color: white;
+  text-align: center;
+}
+
+#icons div {
+  width: 280px;
+}
+
+#icons i {
+  color: #00c6ff;
+  margin-bottom: 20px;
+}
+
+#icons h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+#icons p {
+  font-size: 14px;
+  color: #555;
+  line-height: 24px;
+}
+
+#images {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+#images .img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+
+#logos {
+  background: white;
+  text-align: center;
+  padding: 80px 100px;
+}
+
+#logos h4 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+#logos p {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  line-height: 30px;
+  color: #555;
+}
+
+#logos img {
+  width: 100px;
+  margin: 0 20px;
+}
+
+
+#cards {
+  background: url("assets/Aerial view of Burj Al Arab luxury hotel in Dubai.jpg.webp") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 100px 0;
+}
+
+#cards > div {
+  width: 300px;
+  background: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+#cards > div:hover {
+  transform: translateY(-10px);
+}
+
+#cards h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+#cards p {
+  font-size: 14px;
+  line-height: 25px;
+  color: #555;
+}
+
+.dp {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 20px auto 10px;
+  display: block;
+}
+
+
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.footer h1 {
+  font-size: 24px;
+  color: #dae8ec;
+}
+
+
+
+
+
+
+
+
+
